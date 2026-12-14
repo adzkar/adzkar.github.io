@@ -1,0 +1,47 @@
+body {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  min-height: 100vh;
+  margin: 0;
+  padding: 1.5rem;
+  background: white;
+  text-align: center;
+}
+
+main {
+  width: min(100%, 320px);
+  min-width: 0;
+}
+
+.meme-frame {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 8 / 5;
+}
+
+.meme-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.meme-frame img[hidden] {
+  display: none;
+}
+
+#caption {
+  margin: 1rem 0 0.5rem;
+}
+
+.motion {
+  min-height: 1.5rem;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1rem;
+  margin: 1rem 0 0;
+}
