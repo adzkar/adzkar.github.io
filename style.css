@@ -5,9 +5,7 @@ body {
   min-height: 100vh;
   margin: 0;
   padding: 1.5rem;
-  background: #faf9f6;
-  color: #222;
-  font-family: system-ui, sans-serif;
+  background: white;
   text-align: center;
 }
 
@@ -26,7 +24,6 @@ main {
   display: block;
   width: 100%;
   height: auto;
-  image-rendering: pixelated;
 }
 
 .meme-frame img[hidden] {
@@ -39,11 +36,6 @@ main {
 
 .motion {
   min-height: 1.5rem;
-}
-
-button {
-  font: inherit;
-  font-size: 0.875rem;
 }
 
 .links {

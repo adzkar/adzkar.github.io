@@ -1,28 +1,28 @@
 const memes = [
   {
-    gif: "images/memes/duck.gif",
-    poster: "images/memes/duck.png",
-    alt: "A pixel-art duck paddles across a pond with a traffic cone on its head.",
+    gif: "images/memes/duck-webcam.gif",
+    poster: "images/memes/duck-webcam.png",
+    alt: "A yellow duckling pops into view and stares straight into the camera.",
   },
   {
-    gif: "images/memes/race-car.gif",
-    poster: "images/memes/race-car.png",
-    alt: "A tiny red race car drives in circles around a single traffic cone.",
+    gif: "images/memes/skeleton-support.gif",
+    poster: "images/memes/skeleton-support.png",
+    alt: "A skeleton wearing a headset turns from an old computer to look at the camera.",
   },
   {
-    gif: "images/memes/computer.gif",
-    poster: "images/memes/computer.png",
-    alt: "A boxy old computer shows a loading bar that goes forward and backward.",
+    gif: "images/memes/toast-printer.gif",
+    poster: "images/memes/toast-printer.png",
+    alt: "An old office printer spits out slices of toast.",
   },
 ];
 
 const captions = [
-  "no thoughts. head empty.",
-  "website underthinking",
-  "going nowhere at 300 km/h",
-  "works on my machine",
-  "nothing to see here",
-  "it is what it is",
+  "can you see my screen",
+  "thanks for your patience",
+  "local website still at large",
+  "i thought you hung up",
+  "we are experiencing a website",
+  "nothing has been escalated",
 ];
 
 function pick(items) {

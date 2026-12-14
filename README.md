@@ -21,10 +21,10 @@ python3 -m http.server 8000
 
 ## Asset provenance
 
-The duck with a traffic cone, the race car circling a cone, and the computer
-with a stubborn loading bar are original pixel-art drawings made locally with
-Python and Pillow for this homepage. Each PNG is a frame from its matching GIF.
-All six files are distributed under the repository's [MIT license](LICENSE).
+The webcam duckling, the skeleton at a help desk, and the printer that spits
+out toast use original frames generated for this homepage with OpenAI ImageGen
+and assembled locally with Pillow. Each PNG captures the gag from its matching
+GIF. All six files are distributed under the repository's [MIT license](LICENSE).
 
 ## GitHub Pages
 
