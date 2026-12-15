@@ -50,3 +50,21 @@ main {
   gap: 0.25rem 1rem;
   margin: 1rem 0 0;
 }
+
+.repos-title {
+  margin: 2rem 0 0;
+  font-size: 1rem;
+  text-align: left;
+}
+
+.repos {
+  margin: 0.75rem 0 0;
+  padding: 0 0 0 1.25rem;
+  list-style: disc;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.repos li {
+  margin: 0 0 0.75rem;
+}

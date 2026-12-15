@@ -1,36 +1,120 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>a small website</title>
-    <link rel="icon" href="images/favicon.ico">
-    <link rel="stylesheet" href="style.css">
-    <script src="home.js" defer></script>
-  </head>
-  <body>
-    <main>
-      <div class="meme-frame" id="meme-frame">
-        <noscript>
-          <img
-            src="images/memes/duck-webcam.png"
-            width="320"
-            height="200"
-            alt="A yellow duckling pops into view and stares straight into the camera."
-          >
-        </noscript>
-        <span id="meme-description" hidden></span>
-      </div>
-      <p id="caption">can you see my screen</p>
-      <div class="motion">
-        <button id="meme-prev" type="button" aria-label="previous meme" hidden>prev</button>
-        <button id="motion-toggle" type="button" hidden>pause</button>
-        <button id="meme-next" type="button" aria-label="next meme" hidden>next</button>
-      </div>
-      <p class="links">
-        <a href="https://adzkar.github.io/blog/">stuff i wrote</a>
-        <a href="https://github.com/adzkar">github</a>
-      </p>
-    </main>
-  </body>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>a small website</title>
+        <link rel="icon" href="images/favicon.ico" />
+        <link rel="stylesheet" href="style.css" />
+        <script src="home.js" defer></script>
+    </head>
+    <body>
+        <main>
+            <div class="meme-frame" id="meme-frame">
+                <noscript>
+                    <img
+                        src="images/memes/duck-webcam.png"
+                        width="320"
+                        height="200"
+                        alt="A yellow duckling pops into view and stares straight into the camera."
+                    />
+                </noscript>
+                <span id="meme-description" hidden></span>
+            </div>
+            <p id="caption">can you see my screen</p>
+            <div class="motion">
+                <button
+                    id="meme-prev"
+                    type="button"
+                    aria-label="previous meme"
+                    hidden
+                >
+                    prev
+                </button>
+                <button id="motion-toggle" type="button" hidden>pause</button>
+                <button
+                    id="meme-next"
+                    type="button"
+                    aria-label="next meme"
+                    hidden
+                >
+                    next
+                </button>
+            </div>
+            <p class="links">
+                <a href="https://adzkar.github.io/blog/">stuff i wrote</a>
+                <a href="https://github.com/adzkar">github</a>
+            </p>
+            <h2 class="repos-title">stuff i made</h2>
+            <ul class="repos">
+                <li>
+                    <a
+                        href="https://github.com/adzkar/badminton-tournament-api"
+                        target="_blank"
+                        >badminton-tournament-api</a
+                    >
+                    <br />
+                    a tool for the badminton community that usually runs events:
+                    sign up players, schedule matches, keep score and hand out
+                    prizes
+                </li>
+                <li>
+                    <a href="https://github.com/adzkar/vegito" target="_blank"
+                        >vegito</a
+                    >
+                    <br />
+                    for when an api changes but your neatly tidied collection
+                    shouldn't: review the changes and keep only the ones you
+                    want
+                </li>
+                <li>
+                    <a href="https://github.com/adzkar/exegesis" target="_blank"
+                        >exegesis</a
+                    >
+                    <br />
+                    turns scholarly pdfs into ebooks you can read on an
+                    e-reader, with the columns, footnotes and chapters in the
+                    right order
+                </li>
+                <li>
+                    <a href="https://github.com/adzkar/pr-agent" target="_blank"
+                        >pr-agent</a
+                    >
+                    <br />
+                    keeps an eye on your pull requests and deals with the review
+                    comments so you don't have to babysit them
+                </li>
+                <li>
+                    <a
+                        href="https://github.com/adzkar/analog-no-seconds"
+                        target="_blank"
+                        >analog-no-seconds</a
+                    >
+                    <br />
+                    a garmin watch face with only an hour hand and a minute
+                    hand, because nobody needs to watch the seconds go by
+                </li>
+                <li>
+                    <a
+                        href="https://github.com/adzkar/balai-bahasa"
+                        target="_blank"
+                        >balai-bahasa</a
+                    >
+                    <br />
+                    an offline indonesian dictionary (kbbi) for your e-reader,
+                    so you can look up words without wifi
+                </li>
+                <li>
+                    <a
+                        href="https://github.com/adzkar/git-tweaks"
+                        target="_blank"
+                        >git-tweaks</a
+                    >
+                    <br />
+                    a pile of small git helpers that make juggling and syncing
+                    branches less annoying
+                </li>
+            </ul>
+        </main>
+    </body>
 </html>
