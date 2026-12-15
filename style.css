@@ -10,12 +10,14 @@ body {
 }
 
 main {
-  width: min(100%, 320px);
+  width: min(100%, 480px);
   min-width: 0;
 }
 
 .meme-frame {
   position: relative;
+  width: min(100%, 320px);
+  margin: 0 auto;
   aspect-ratio: 8 / 5;
 }
 
@@ -61,7 +63,7 @@ main {
   margin: 0.75rem 0 0;
   padding: 0 0 0 1.25rem;
   list-style: disc;
-  font-size: 0.9rem;
+  font-size: 1rem;
   text-align: left;
 }
 
