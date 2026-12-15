@@ -23,90 +23,71 @@ const memes = [
     gif: "images/memes/toast-printer.gif",
     poster: "images/memes/toast-printer.png",
     alt: "An old office printer spits out slices of toast.",
-    captions: [
-      "we are experiencing a website",
-      "ticket closed. problem still open",
-    ],
+    captions: ["we are experiencing a website", "ticket closed. problem still open"],
   },
   {
     gif: "images/memes/race-horse.gif",
     poster: "images/memes/race-horse.png",
     alt: "A galloping racehorse from an 1887 photo sequence runs in place on a loop.",
-    captions: [
-      "going nowhere at 300 km/h",
-      "works on my machine",
-    ],
+    captions: ["going nowhere at 300 km/h", "works on my machine"],
   },
   {
     gif: "images/memes/horse-jump.gif",
     poster: "images/memes/horse-jump.png",
     alt: "A horse in a 1887 photo sequence jumps over and over in place.",
-    captions: [
-      "nothing has been escalated",
-      "local website still at large",
-    ],
+    captions: ["nothing has been escalated", "local website still at large"],
   },
   {
     gif: "images/memes/horse-pace.gif",
     poster: "images/memes/horse-pace.png",
     alt: "A horse in a 1887 photo sequence paces in place on a loop.",
-    captions: [
-      "going nowhere at 300 km/h",
-      "no thoughts. head empty.",
-    ],
+    captions: ["going nowhere at 300 km/h", "no thoughts. head empty."],
   },
   {
     gif: "images/memes/horse-walk.gif",
     poster: "images/memes/horse-walk.png",
     alt: "A horse in a 1887 photo sequence walks forward and gets nowhere.",
-    captions: [
-      "it is what it is",
-      "nothing to see here",
-    ],
+    captions: ["it is what it is", "nothing to see here"],
   },
   {
     gif: "images/memes/hamster-wheels.gif",
     poster: "images/memes/hamster-wheels.png",
     alt: "Two hamsters run in their wheels and get nowhere.",
-    captions: [
-      "website underthinking",
-      "going nowhere at 300 km/h",
-    ],
+    captions: ["website underthinking", "going nowhere at 300 km/h"],
   },
   {
     gif: "images/memes/cat-fall.gif",
     poster: "images/memes/cat-fall.png",
     alt: "A cat tumbles off a ledge in a looping animation.",
-    captions: [
-      "nothing has been escalated",
-      "it is what it is",
-    ],
+    captions: ["nothing has been escalated", "it is what it is"],
   },
   {
     gif: "images/memes/cat-laptop.gif",
     poster: "images/memes/cat-laptop.png",
     alt: "A cat sits on a laptop and refuses to move.",
-    captions: [
-      "have you tried turning it off and leaving",
-      "can you see my screen",
-    ],
+    captions: ["have you tried turning it off and leaving", "can you see my screen"],
   },
   {
     gif: "images/memes/rick-dance.gif",
     poster: "images/memes/rick-dance.png",
     alt: "A singer in a dark blazer and striped shirt dances stiffly behind a microphone stand.",
-    captions: [
-      "we are experiencing a website",
-      "never gonna give you a website",
-    ],
+    captions: ["we are experiencing a website", "never gonna give you a up"],
   },
   {
     gif: "images/memes/nyan-cat.gif",
     poster: "images/memes/nyan-cat.png",
     alt: "A pixel-art cat with a pastry body flies through space leaving a rainbow trail.",
+    captions: ["going nowhere at 300 km/h", "website underthinking"],
+  },
+  {
+    gif: "images/memes/talking-head.gif",
+    poster: "images/memes/talking-head.png",
+    alt: "A man's talking head floats inside a glass cube while a tiny figure runs in a blue box.",
     captions: [
-      "going nowhere at 300 km/h",
-      "website underthinking",
+      "talking head. head talking.",
+      "same as it ever was",
+      "well, how did i get here?",
+      "no thoughts. head empty.",
     ],
   },
 ];
