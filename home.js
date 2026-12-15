@@ -14,6 +14,51 @@ const memes = [
     poster: "images/memes/toast-printer.png",
     alt: "An old office printer spits out slices of toast.",
   },
+  {
+    gif: "images/memes/race-horse.gif",
+    poster: "images/memes/race-horse.png",
+    alt: "A galloping racehorse from an 1887 photo sequence runs in place on a loop.",
+  },
+  {
+    gif: "images/memes/horse-jump.gif",
+    poster: "images/memes/horse-jump.png",
+    alt: "A horse in a 1887 photo sequence jumps over and over in place.",
+  },
+  {
+    gif: "images/memes/horse-pace.gif",
+    poster: "images/memes/horse-pace.png",
+    alt: "A horse in a 1887 photo sequence paces in place on a loop.",
+  },
+  {
+    gif: "images/memes/horse-walk.gif",
+    poster: "images/memes/horse-walk.png",
+    alt: "A horse in a 1887 photo sequence walks forward and gets nowhere.",
+  },
+  {
+    gif: "images/memes/hamster-wheels.gif",
+    poster: "images/memes/hamster-wheels.png",
+    alt: "Two hamsters run in their wheels and get nowhere.",
+  },
+  {
+    gif: "images/memes/cat-fall.gif",
+    poster: "images/memes/cat-fall.png",
+    alt: "A cat tumbles off a ledge in a looping animation.",
+  },
+  {
+    gif: "images/memes/cat-laptop.gif",
+    poster: "images/memes/cat-laptop.png",
+    alt: "A cat sits on a laptop and refuses to move.",
+  },
+  {
+    gif: "images/memes/rick-dance.gif",
+    poster: "images/memes/rick-dance.png",
+    alt: "A singer in a dark blazer and striped shirt dances stiffly behind a microphone stand.",
+  },
+  {
+    gif: "images/memes/nyan-cat.gif",
+    poster: "images/memes/nyan-cat.png",
+    alt: "A pixel-art cat with a pastry body flies through space leaving a rainbow trail.",
+  },
 ];
 
 const captions = [
@@ -23,6 +68,13 @@ const captions = [
   "i thought you hung up",
   "we are experiencing a website",
   "nothing has been escalated",
+  "please hold, i am also holding",
+  "this call may be recorded by a duck",
+  "have you tried turning it off and leaving",
+  "your call is important to nobody",
+  "ticket closed. problem still open",
+  "no thoughts. head empty.",
+  "works on my machine",
 ];
 
 function pick(items) {
@@ -71,5 +123,4 @@ reducedMotion.addEventListener("change", (event) => {
 });
 
 frame.append(image);
-toggle.hidden = false;
 setPlaying(!reducedMotion.matches);
